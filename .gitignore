@@ -1,7 +1,7 @@
-.dotnet/
-**/bin/
-**/obj/
 node_modules/
+.next/
+/src/frontend/
+/src/web/
 .env
 .env.*
 !.env.example
